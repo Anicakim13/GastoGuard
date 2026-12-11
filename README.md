@@ -4,22 +4,25 @@
 
 GastoGuard is a student-focused, offline-friendly expense tracking application designed to help students manage their finances and develop better spending habits.
 
-The application allows users to record their income and expenses, monitor their spending, review transaction history, and understand their spending patterns through organized summaries.
+The application allows users to record their income and expenses, monitor their spending, review transaction history, manage budget limits, and understand their spending patterns through organized summaries.
 
 ## Project Overview
 
 Managing personal finances can be challenging for students, especially when tracking daily expenses and maintaining a budget. GastoGuard aims to provide a simple and accessible way to monitor financial activities and encourage responsible spending.
 
-The application is being developed using Flutter and Dart, with a focus on a clean, beginner-friendly interface and an offline-friendly experience.
+The application is developed using Flutter and Dart, with a focus on a clean, beginner-friendly interface, local data storage, and an offline-friendly experience.
 
-## Current Features
+## Key Features
 
-- **Dashboard** – Displays an overview of the user's financial activity.
-- **Add Transaction** – Allows users to record income and expenses.
+- **Dashboard** – Displays an overview of the user's financial activity, including available budget and spending information.
+- **Add Transaction** – Allows users to record income and expenses with relevant details and categories.
 - **Transaction History** – Displays recorded transactions with filtering and organization features.
-- **Spending Summary** – Presents spending information through summaries and visual charts.
-- **Budget Settings** – Provides weekly and monthly budget limits with configurable spending alerts.
-- **Navigation** – Provides navigation between the application's main sections.
+- **Spending Summary** – Presents spending information through summaries and visual charts to help users understand their spending patterns.
+- **Budget Settings** – Allows users to configure weekly and monthly budget limits.
+- **Budget Alerts** – Provides spending alerts when users reach configured budget thresholds, helping them monitor their expenses.
+- **Profile Settings** – Allows users to update their display name.
+- **Delete Data** – Provides an option to clear stored application data through a confirmation process.
+- **Navigation** – Provides access to the application's main sections and settings.
 
 ## Technology Stack
 
@@ -27,6 +30,7 @@ The application is being developed using Flutter and Dart, with a focus on a cle
 |---|---|
 | Flutter | Cross-platform application development |
 | Dart | Primary programming language |
+| SQLite | Local database storage |
 | Material Design | User interface components |
 | Git | Version control |
 | GitHub | Source code hosting and collaboration |
@@ -90,15 +94,22 @@ flutter analyze
 
 ## Development Status
 
-GastoGuard is currently under active development.
+GastoGuard has completed its core development and is ready for use.
 
-The current implementation includes the main user interface, transaction-related features, spending summaries, and an initial budget settings screen.
+The application now includes its main expense-tracking features, local database storage, budget management, and profile settings.
 
-**Development notes:**
-- Budget settings are currently implemented as a standalone UI feature.
-- Transaction data is currently managed in application memory.
-- Persistent storage and backend integration have not yet been implemented.
-- Additional screens and integrations are planned for future development.
+Implemented functionality includes:
+
+- Recording and managing income and expense transactions.
+- Storing transaction data locally using a database.
+- Viewing transaction history and spending summaries.
+- Configuring weekly and monthly budget limits.
+- Setting up budget alerts with configurable spending thresholds.
+- Updating profile display information.
+- Clearing application data through the Delete Data feature.
+- Navigating between the application's main screens and settings.
+
+The application is designed to support offline use through local data storage. Backend integration and additional improvements are potential areas for future development.
 
 ## Project Goal
 
